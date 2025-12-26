@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" href="image/favi.jfif"/>
+</head>
+
+<body>
+
+<h2 style="text-align:center; margin-bottom:20px;">Image Gallery</h2>
+
+<div class="filters">
+  <button onclick="filterImages('all')">All</button>
+  <button onclick="filterImages('baber')">Baber</button>
+  <button onclick="filterImages('amir')">Amir</button>
+  <button onclick="filterImages('sultan')">Sultanam</button>
+  <button onclick="filterImages('ass')">Silent Killers (Assassins)</button>
+</div>
+
+<!-- IMAGE GALLERY -->
+<div class="gallery">
+  <img src="image/a1.jpg" data-category="amir" onclick="openLightbox(0)">
+  <img src="image/a2.jpg" data-category="amir" onclick="openLightbox(1)">
+  <img src="image/a3.jpg" data-category="amir" onclick="openLightbox(2)">
+  <img src="image/a4.jpg" data-category="amir" onclick="openLightbox(3)">
+
+  <img src="image/baber.jpg" data-category="baber" onclick="openLightbox(4)">
+  <img src="image/b1.jpg" data-category="baber" onclick="openLightbox(5)">
+  <img src="image/b2.jpg" data-category="baber" onclick="openLightbox(6)">
+  <img src="image/score.jpg" data-category="baber" onclick="openLightbox(7)">
+
+  <img src="image/s1.jfif" data-category="sultan" onclick="openLightbox(8)">
+  <img src="image/s2.jfif" data-category="sultan" onclick="openLightbox(9)">
+  <img src="image/s3.jfif" data-category="sultan" onclick="openLightbox(10)">
+  <img src="image/s4.jfif" data-category="sultan" onclick="openLightbox(11)">
+
+  <img src="image/ass1.jfif" data-category="ass" onclick="openLightbox(12)">
+  <img src="image/ass2.jfif" data-category="ass" onclick="openLightbox(13)">
+  <img src="image/ass3.jfif" data-category="ass" onclick="openLightbox(14)">
+  <img src="image/ass4.jfif" data-category="ass" onclick="openLightbox(15)">
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="close" onclick="closeLightbox()">✖</button>
+  <button class="prev" onclick="prevImage()">⟨</button>
+  <img id="lightbox-img">
+  <button class="next" onclick="nextImage()">⟩</button>
+</div>
+
+<script src="script.js">
+</script>
+
+</body>
+</html>
